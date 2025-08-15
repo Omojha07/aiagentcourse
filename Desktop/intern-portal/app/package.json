@@ -1,5 +1,5 @@
 {
-  "name": "fundrisenextjs",
+  "name": "intern-portal",
   "scripts": {
     "build": "next build",
     "dev": "next dev",
